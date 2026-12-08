@@ -1,5 +1,8 @@
 # Trilha JS Developer - Pokedex
 
-Teste de modificação
+Desafio do curso "Formação JavaScript Developer - DIO"
 
-Outra modificação teste
+Foi realizada a alteração da lista completa dos Pokemons,
+para filtros de cada categoria individual, mesmo os Pokemons tendo uma ou mais categorias.
+
+O carregamento antes era manual (clicando no botão lead more) e agora irá aparecer por completo quando a página ir rolando.
